@@ -1,0 +1,31 @@
+# Build and IDE files
+/out/
+/bin/
+/target/
+.gradle/
+.classpath
+.project
+.settings/
+.idea/
+
+# Logs and temp
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Java files
+*.class
+
+# Backup
+*.bak
+*.swp
+
+# Libs
+*.jar
+!libs/
+
+# Environment configs
+.env
